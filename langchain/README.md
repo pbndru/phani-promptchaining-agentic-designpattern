@@ -20,7 +20,7 @@ python langchain/main.py
 
 ## How it works
 ```
-Report → [Summarize] → [Extract Trends] → [Draft Email]
+Report → [Security Analyst] → [Risk Assessor] → [Mitigation Planner ]
 ```
 
 Each step is a `ChatPromptTemplate` chained with `|` using LCEL. The output of one prompt becomes the input of the next.

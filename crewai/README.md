@@ -20,7 +20,7 @@ python crewai/main.py
 
 ## How it works
 ```
-Report → [Summarizer Agent] → [Trend Analyst Agent] → [Email Writer Agent]
+Report → [Security Analyst Agent] → [Risk Assessor Agent] → [Mitigation Planner Agent]
 ```
 
 Three agents run sequentially (`Process.sequential`). Each task passes its output to the next via `context=[previous_task]`.
